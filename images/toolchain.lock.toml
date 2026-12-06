@@ -12,7 +12,7 @@ schema = 1
 # published toolchain release; clients refuse a channel lock whose sequence is not
 # greater than the one they run. `min_cli_version` is the oldest CLI allowed to
 # use this lock. `yanked` lists withdrawn `tool@version` entries or digests.
-sequence = 34
+sequence = 35
 min_cli_version = "0.1.2"
 yanked = []
 
@@ -57,21 +57,21 @@ digest = "sha256:28bd5fe8b56d1bd048e5babf5b10710ebe0bae67db86916198a6eec434943f8
 # the newest versions published before that time, so every build of a pin gets
 # the dependency set that was tested with it. Update entries with
 # scripts/bump-tool.sh, which applies a three-day release and dependency cooldown.
-claude   = { package = "@anthropic-ai/claude-code", version = "2.1.332", integrity = "sha512-tvSh6bLvEbd97APD31AnojOrRC3AmcRj5R8sF8QIQitu3x2ucOb1kKmTkGDw41kjva+CGJfpkt+wYouk6yv56Q==", resolved_before = "2026-11-30T07:40:18Z", channel = "stable", smoke = "ci", smoke_date = "2026-12-05", smoke_arch = ["amd64"], home_exec_paths = [], published_at = "2026-11-24T22:06:38.097Z", cooldown_waived = "" }
-codex    = { package = "@openai/codex",             version = "0.173.0", integrity = "sha512-DmeLXq5gNEktKqi4k3/VolB8oS5g36gtGbd5Oovuwj7wk5pRbtRb90KOvtUz4+2nZPh2GKC0apNxkVyYz/OD1A==", resolved_before = "2026-12-02T15:43:47Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-05", smoke_arch = ["amd64"], home_exec_paths = [], daemon_seed_layout = 1, published_at = "2026-12-02T02:23:00.683Z", cooldown_waived = "" }
-opencode = { package = "opencode-ai",               version = "1.19.6", integrity = "sha512-x0yTvlq3Cyhp3z1IhsNlktLa9M/FSbpMWiDlcGljKMTlBKdHM/um/03JedJa71N2yNlHkOvOPI0H4tbyXuuGwA==", resolved_before = "2026-11-17T15:33:44Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-05", smoke_arch = ["amd64"], home_exec_paths = [], needs_exec_tmpdir = true, published_at = "2026-11-17T07:22:20.263Z", cooldown_waived = "" }
+claude   = { package = "@anthropic-ai/claude-code", version = "2.1.332", integrity = "sha512-tvSh6bLvEbd97APD31AnojOrRC3AmcRj5R8sF8QIQitu3x2ucOb1kKmTkGDw41kjva+CGJfpkt+wYouk6yv56Q==", resolved_before = "2026-11-30T07:40:18Z", channel = "stable", smoke = "ci", smoke_date = "2026-12-06", smoke_arch = ["amd64"], home_exec_paths = [], published_at = "2026-11-24T22:06:38.097Z", cooldown_waived = "" }
+codex    = { package = "@openai/codex",             version = "0.173.0", integrity = "sha512-DmeLXq5gNEktKqi4k3/VolB8oS5g36gtGbd5Oovuwj7wk5pRbtRb90KOvtUz4+2nZPh2GKC0apNxkVyYz/OD1A==", resolved_before = "2026-12-02T15:43:47Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-06", smoke_arch = ["amd64"], home_exec_paths = [], daemon_seed_layout = 1, published_at = "2026-12-02T02:23:00.683Z", cooldown_waived = "" }
+opencode = { package = "opencode-ai",               version = "1.19.6", integrity = "sha512-x0yTvlq3Cyhp3z1IhsNlktLa9M/FSbpMWiDlcGljKMTlBKdHM/um/03JedJa71N2yNlHkOvOPI0H4tbyXuuGwA==", resolved_before = "2026-11-17T15:33:44Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-06", smoke_arch = ["amd64"], home_exec_paths = [], needs_exec_tmpdir = true, published_at = "2026-11-17T07:22:20.263Z", cooldown_waived = "" }
 
 # Pi — "a minimal agent harness" (https://pi.dev). Scoped npm package (the bare
 # `pi` name is an UNRELATED joke package). Installed with `--ignore-scripts`.
 # Version/schema verified against its bundled models.json documentation and
 # provider composer while fixing fail-closed broker routing.
-pi       = { package = "@earendil-works/pi-coding-agent", version = "1.7.0", integrity = "sha512-opRelA1oqV/o+cByICMYU87oiHuICeCkghHMqsZsDwDz9F6qo8HFhoH4J/wZkr6tBeFor7ryOSwEmpZsusYrbA==", resolved_before = "2026-11-27T19:25:34Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-05", smoke_arch = ["amd64"], home_exec_paths = [], path_tools = ["rg", "fd"], published_at = "2026-11-27T16:58:41.018Z", cooldown_waived = "" }
+pi       = { package = "@earendil-works/pi-coding-agent", version = "1.8.0", integrity = "sha512-0ZsEDc+/Gl/ag6TNpPGecIWfC0DGsaVJonAT/8erGfBbSBwd8y/MQHZ+27uKT6SdWRsNjORQgcOz+dBILLep5g==", resolved_before = "2026-12-03T15:45:58Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-06", smoke_arch = ["amd64"], home_exec_paths = [], path_tools = ["rg", "fd"], published_at = "2026-12-03T12:40:45.354Z", cooldown_waived = "" }
 
 # omp — coding agent at https://omp.sh (npm `@oh-my-pi/pi-coding-agent`, bin `omp`).
 # Different lineage from `pi` above. Requires Bun (see bun_* in [base]); install
 # with `--ignore-scripts`. Integrity verified via `npm view` 2026-07-30.
 # omp records the two search tools installed by this design; additional utilities are not included.
-omp      = { package = "@oh-my-pi/pi-coding-agent", version = "19.4.1", integrity = "sha512-jNxDgRsnDA1WExHatbEsxwvLKWvUR+XFEpCmR1zyLcMHxeTza0JhL+xeQ2AJs7PDf7p8GG22pEPpAs/ewC6jyA==", resolved_before = "2026-12-02T15:43:52Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-05", smoke_arch = ["amd64"], home_exec_paths = [], path_tools = ["rg", "fd"], published_at = "2026-12-01T18:53:25.478Z", cooldown_waived = "" }
+omp      = { package = "@oh-my-pi/pi-coding-agent", version = "19.4.1", integrity = "sha512-jNxDgRsnDA1WExHatbEsxwvLKWvUR+XFEpCmR1zyLcMHxeTza0JhL+xeQ2AJs7PDf7p8GG22pEPpAs/ewC6jyA==", resolved_before = "2026-12-02T15:43:52Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-06", smoke_arch = ["amd64"], home_exec_paths = [], path_tools = ["rg", "fd"], published_at = "2026-12-01T18:53:25.478Z", cooldown_waived = "" }
 playwright_core = { package = "playwright-core", version = "1.65.2", integrity = "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==", resolved_before = "2026-12-02T15:43:54Z", channel = "latest", smoke = "none", smoke_date = "", smoke_arch = [], published_at = "2026-12-01T18:46:17.480Z", cooldown_waived = "" }
 
 # Kimi needs NO separate tool entry/image: it is `claude` or `codex` pointed at
