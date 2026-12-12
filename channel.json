@@ -10,14 +10,14 @@
     "yanked_versions": []
   },
   "toolchain": {
-    "sequence": 39,
-    "tag": "toolchain-39",
-    "digest": "1ab6f3b26b8f",
+    "sequence": 40,
+    "tag": "toolchain-40",
+    "digest": "9c1168af6691",
     "min_cli_version": "0.1.2",
-    "lock_url": "https://github.com/sayre4ux/capscode/releases/download/toolchain-39/toolchain.lock.toml",
-    "lock_sha256": "bdee56bfd1fcdfaf8a46c8c4a6a5657285dc2d0ea25e835025474f8274f534a0",
-    "attestation_url": "https://github.com/sayre4ux/capscode/releases/download/toolchain-39/toolchain.lock.toml.sigstore",
-    "attestation_sha256": "5d671237ea7764dcdd3a45b3841a911a28f553a8e10201dce882c828206a47af",
+    "lock_url": "https://github.com/sayre4ux/capscode/releases/download/toolchain-40/toolchain.lock.toml",
+    "lock_sha256": "6bfd73fb5732aed50f402cf4fc56808270aea1e7cf723cd824323ef38980de1a",
+    "attestation_url": "https://github.com/sayre4ux/capscode/releases/download/toolchain-40/toolchain.lock.toml.sigstore",
+    "attestation_sha256": "96498702b3ab4bc0ee8232f06a80fb15be10b13363fd35766b095fb95105c991",
     "yanked": []
   }
 }
