@@ -12,7 +12,7 @@ schema = 1
 # published toolchain release; clients refuse a channel lock whose sequence is not
 # greater than the one they run. `min_cli_version` is the oldest CLI allowed to
 # use this lock. `yanked` lists withdrawn `tool@version` entries or digests.
-sequence = 43
+sequence = 44
 min_cli_version = "0.1.2"
 yanked = []
 
@@ -71,7 +71,7 @@ pi       = { package = "@earendil-works/pi-coding-agent", version = "1.10.0", in
 # Different lineage from `pi` above. Requires Bun (see bun_* in [base]); install
 # with `--ignore-scripts`. Integrity verified via `npm view` 2026-07-30.
 # omp records the two search tools installed by this design; additional utilities are not included.
-omp      = { package = "@oh-my-pi/pi-coding-agent", version = "19.5.1", integrity = "sha512-/rW+hdAZSLNHojDiXDD0dqzej07iwqMIPgGRDY1xOQcMw7Qr8S7qRE/Oi/OL+Kkv8XSd4/aNui5gwTNgCjgf7A==", resolved_before = "2026-12-12T01:59:53Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-16", smoke_arch = ["amd64"], home_exec_paths = [], path_tools = ["rg", "fd"], published_at = "2026-12-11T18:17:04.179Z", cooldown_waived = "" }
+omp      = { package = "@oh-my-pi/pi-coding-agent", version = "19.6.0", integrity = "sha512-tl1PhcMdj3RoTDKfifmX8npreQKE4TzYcjX/2lgubh3vQVNBMOLkgKoOK/VEzI2jiLUvfH19WlsjwUMrV3OSbw==", resolved_before = "2026-12-13T17:21:30Z", channel = "latest", smoke = "ci", smoke_date = "2026-12-16", smoke_arch = ["amd64"], home_exec_paths = [], path_tools = ["rg", "fd"], published_at = "2026-12-13T02:34:12.488Z", cooldown_waived = "" }
 playwright_core = { package = "playwright-core", version = "1.66.0", integrity = "sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==", resolved_before = "2026-12-10T21:50:45Z", channel = "latest", smoke = "none", smoke_date = "", smoke_arch = [], published_at = "2026-12-10T19:57:13.051Z", cooldown_waived = "" }
 
 # Kimi needs NO separate tool entry/image: it is `claude` or `codex` pointed at
